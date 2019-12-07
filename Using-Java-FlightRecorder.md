@@ -7,3 +7,5 @@ In order to launch the profiler with IntelliJ, run the configuration titled `Ter
 ## Gradle
 
 If you are not using IntelliJ, then you can launch the profiler from the command line with gradle. To do this, use the `profile` task in place of the `game` task. For example, running `gradlew jar profile` will build all of the modules and run the game with the profiler enabled.
+
+*NOTE: The gradle task has not been merged yet, so this will not work at the moment.*
