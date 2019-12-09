@@ -2,3 +2,4 @@
 * [[Using Java FlightRecorder]]
 * [[Analyzing JFR Recordings]]
 * [[Examples]]
+    * [[String Concatenation]]
