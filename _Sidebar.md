@@ -1,5 +1,3 @@
-[[Home]]
-
-[[Using Java FlightRecorder]]
-
-[[Analyzing JFR Recordings]]
+* [[Home]]
+* [[Using Java FlightRecorder]]
+* [[Analyzing JFR Recordings]]
